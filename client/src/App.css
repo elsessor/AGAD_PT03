@@ -397,7 +397,6 @@ body {
   overflow-y: auto;
 }
 
-/* Responsive design */
 @media (max-width: 768px) {
   .postman-container {
     padding: 1rem;
